@@ -445,3 +445,9 @@ Ordinea coloanelor din TikTok Affiliate Center → Sample requests:
 - Hook care merge: creatoarea tine punga/cutia fara sa arate ce e inauntru (curiozitate) -> reveal treptat, reactie naturala, continut mai putin scriptat. De pus in brief-urile viitoare.
 - Alina: "Spanish creators are huge" -> focus pe tot ce tine de spaniola, si pe Amazon si pe TTS.
 - Bogdana: la inceput veneau multe requests de la creatori hispanici, de aceea s-a facut campania extra doar English (Santa hats live EN) pt echilibru.
+
+### December push (cerut de Iryna 30.11)
+- Santa Hats: reach-out la TOTI care au primit sample (prioritate cei cu vanzari, dar si cei care n-au postat), EN + ES, brief nou promotional, mai multe video + LIVE in urmatoarele 2 saptamani. Scop: sell-through stoc Santa Hats inainte de Craciun.
+- Mesaje cheie: free shipping on qualifying orders (peste $29.98), Buy More Save More (2 = -5%, 3 = -10%), cumpara mai multe pack-uri (familie + cadouri, petreceri, colegi, poze de familie).
+- Hooks: "December is officially here... shopping hack", "Hosting Christmas this year?...", "Get a pack for your family and another for gifting...".
+- Dermaplaning: acelasi push tot decembrie, catre creatorii care au primit produsele; unghi: stock up before the holidays, holiday-ready glowing skin, extra pack for gifting.
