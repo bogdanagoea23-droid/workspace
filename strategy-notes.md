@@ -451,3 +451,7 @@ Ordinea coloanelor din TikTok Affiliate Center → Sample requests:
 - Mesaje cheie: free shipping on qualifying orders (peste $29.98), Buy More Save More (2 = -5%, 3 = -10%), cumpara mai multe pack-uri (familie + cadouri, petreceri, colegi, poze de familie).
 - Hooks: "December is officially here... shopping hack", "Hosting Christmas this year?...", "Get a pack for your family and another for gifting...".
 - Dermaplaning: acelasi push tot decembrie, catre creatorii care au primit produsele; unghi: stock up before the holidays, holiday-ready glowing skin, extra pack for gifting.
+
+### Ad/spark codes primite (03.12)
+- gstoud (Carmel Delight), dermaplaning: spark code primit in chat 03.12 (vezi chatul TikTok pentru cod).
+- royalfinds11, Santa Hats: spark code pentru primul video (7713770019619998990), trimis in grup catre Aftab pt GMV Max; codul pt al doilea video urmeaza.
