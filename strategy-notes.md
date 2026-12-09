@@ -455,3 +455,4 @@ Ordinea coloanelor din TikTok Affiliate Center → Sample requests:
 ### Ad/spark codes primite (03.12)
 - gstoud (Carmel Delight), dermaplaning: spark code primit in chat 03.12 (vezi chatul TikTok pentru cod).
 - royalfinds11, Santa Hats: spark code pentru primul video (7713770019619998990), trimis in grup catre Aftab pt GMV Max; codul pt al doilea video urmeaza.
+- delreyyyydizzy (Danielle), dermaplaning: 2 spark codes primite in chat 09.12 (vezi chatul TikTok pentru coduri).
