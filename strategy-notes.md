@@ -459,3 +459,14 @@ Ordinea coloanelor din TikTok Affiliate Center → Sample requests:
 
 ### Instagram (09.12)
 - Cont IG creat: username dermaplaning_glow, nume afisat "Derma Glow". Directia: dermaplaning, ton premium skincare.
+
+### Niveluri creatori TikTok Shop (L0–L7), dupa GMV pe ultimele 30 de zile (sursa: Hubfluence)
+- L0: $0 – $1K (noi sau aproape inactivi)
+- L1: $1K – $5K (incep sa vanda constant)
+- L2: $5K – $25K (mid-tier, conversie dovedita)
+- L3: $25K – $60K (performeri puternici, GMV lunar constant)
+- L4: $60K – $150K (reach si vanzari reale)
+- L5: $150K – $400K (top affiliate, volum serios)
+- L6: $400K – $1.5M (elita, aproape full-time sellers)
+- L7: peste $1.5M (top of market)
+- Nivelul se recalculeaza continuu (fereastra de 30 de zile), poate urca sau cobori.
