@@ -470,3 +470,7 @@ Ordinea coloanelor din TikTok Affiliate Center → Sample requests:
 - L6: $400K – $1.5M (elita, aproape full-time sellers)
 - L7: peste $1.5M (top of market)
 - Nivelul se recalculeaza continuu (fereastra de 30 de zile), poate urca sau cobori.
+
+### Email outreach catre creatori (12.12)
+- Bogdana confirma: avem voie sa contactam creatorii pe email (nu mai trebuie confirmat cu Alina).
+- Planul Cruva nu include Email Campaigns. Platforma recomandata: Instantly (alternativa Smartlead), conectat la emailul Titan (Hostinger) prin IMAP/SMTP.
