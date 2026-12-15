@@ -474,3 +474,6 @@ Ordinea coloanelor din TikTok Affiliate Center → Sample requests:
 ### Email outreach catre creatori (12.12)
 - Bogdana confirma: avem voie sa contactam creatorii pe email (nu mai trebuie confirmat cu Alina).
 - Planul Cruva nu include Email Campaigns. Platforma recomandata: Instantly (alternativa Smartlead), conectat la emailul Titan (Hostinger) prin IMAP/SMTP.
+- DNS (DKIM, SPF, DMARC, MX) setat de Alina pe domeniu; contul Instantly are status Active, warm-up pornit.
+- Deliverability test „bb” (14–15.12, One Time): 13 inbox (65%), 7 spam (35%), 0 category. Sub 70–80% inbox: nu scalam; continuam warm-up si repetam testul dupa cateva zile inainte de campanii mari.
+- In inbox-ul Titan apar si emailuri nesolicitate de la expeditori necunoscuti (ex. „Bogdana, looking for work?”, „Bogdana, who is your ideal customer?”). Nu raspundem la ele.
