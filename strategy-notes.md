@@ -503,3 +503,8 @@ Ordinea coloanelor din TikTok Affiliate Center → Sample requests:
 - Pagina „Sample approval rules" pentru Alina/Iryna (inainte de marti, Bogdana offline): doar pachete mici (4/6), criterii GMV/sample score/content fit, limita zilnica/saptamanala, urmarire post/vanzari per sample. Se potriveste cu cererea Irynei (sample-uri strategice, ROI). Inca de scris.
 - Baseline TikTok Glow&Gear (@glow_and_gear), 18.12: 3,641 followers, 12.7K likes, 306 following. De comparat pe 29.12. Videourile proprii au 29-404 vizualizari, deci reach-ul organic al paginii e mic; creatorii sunt cei care aduc audienta.
 - Seller Center, Promotions (18.12): Follower coupon with Min Spend $29.99 (Ongoing, pana 7.11.2027, GMV $1,678.62); Santa Hats 20% Off (Ongoing pana 13.01.2027, GMV $10,463.49); „10% - Entire Catalog - on Order Value $35+" (cupon nou, 17.12-14.01); Buy X get Y% off pana 31.12; Free shipping min $29.98 (indefinit).
+
+### Creator de urmarit indeaproape: yoselinceniti (Yoss Ceniti) – 18.12
+- Apare in Samples to review (1 request): Sample score 92, sample posting rate 48.84%, avg views/video 1.8K, 30-day GMV $173,759.86, 10.1K items sold, PPS 4.4/5.0, Beauty & Personal Care, 113.6K followers, Female 76%, 25-34.
+- Creator performant si cu rata mare de postare: prioritate pentru relatie (engagement, VIP Creator Team, produse noi). Bogdana o urmareste indeaproape; reminder programat pentru 19.12 dimineata.
+- DM scris (EN) sa o determine sa raspunda si sa interactioneze cu noi; fara contacte si fara promisiuni neconfirmate.
