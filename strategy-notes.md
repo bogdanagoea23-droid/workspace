@@ -477,3 +477,8 @@ Ordinea coloanelor din TikTok Affiliate Center → Sample requests:
 - DNS (DKIM, SPF, DMARC, MX) setat de Alina pe domeniu; contul Instantly are status Active, warm-up pornit.
 - Deliverability test „bb” (14–15.12, One Time): 13 inbox (65%), 7 spam (35%), 0 category. Sub 70–80% inbox: nu scalam; continuam warm-up si repetam testul dupa cateva zile inainte de campanii mari.
 - In inbox-ul Titan apar si emailuri nesolicitate de la expeditori necunoscuti (ex. „Bogdana, looking for work?”, „Bogdana, who is your ideal customer?”). Nu raspundem la ele.
+
+### Cont Google pe emailul Titan (cerut de Alina, 17.12)
+- Alina cere ca fiecare din echipa sa creeze un Google Account folosind emailul Titan (@mymedproducts.com), in ziua urmatoare, si sa confirme pe grup ca emailul si contul Google functioneaza.
+- Dupa confirmare: adaugare in Google Chat, apeluri saptamanale si task-uri de test in calendar.
+- Pasii: accounts.google.com -> Create account -> For my personal use -> „Use your existing email" -> cod de verificare primit pe emailul Titan.
