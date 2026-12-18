@@ -509,3 +509,11 @@ Ordinea coloanelor din TikTok Affiliate Center → Sample requests:
 - Creator performant si cu rata mare de postare: prioritate pentru relatie (engagement, VIP Creator Team, produse noi). Bogdana o urmareste indeaproape; reminder programat pentru 19.12 dimineata.
 - DM scris (EN) sa o determine sa raspunda si sa interactioneze cu noi; fara contacte si fara promisiuni neconfirmate.
 - 18.12: Bogdana a aprobat manual sample-ul lui yoselinceniti (Samples to review). De urmarit: livrare, postare, raspuns la DM.
+
+### Verificare aprobari Santa Hats / Open Collab in Cruva (18.12)
+- Cruva -> Affiliate CRM -> Sample Requests, filtre: Produs Vonadale, Source Open Collab. Approval = Manually approved: 29 cereri (11.11-16.12). Approval = Auto-approved: 0 rezultate.
+- Cruva -> Sample Requests -> Auto Review: "No rules found" (nicio regula de aprobare automata in Cruva).
+- Concluzie: toate cererile Vonadale din Open Collab au fost aprobate manual; nimic nu s-a aprobat automat. Bogdana e singura care aproba sample-uri.
+- Cele 2 cazuri problema (aprobate 16.12): marielayroberto (pachet 50, L4, 30d GMV $81.7K din care $29.6K LIVE) si lisseth.barrera7 (pachet 46, L2, 30d GMV $26K din care $24.4K LIVE). Biografiile lor sunt in spaniola: mesajele catre ele merg mai bine in spaniola.
+- Creatori cu pachete mici care au postat: daniag2021 (12-pack, L6), jess_happydayz (6, LIVE GMV $129K), soylisimora (12-pack). Content Pending: ttsdealsforyou, thalia_hr, bessynoguera, karinablancoo, cuquilamoracome.
+- Regula noua propusa: aprobam doar creatori L4+ cu sample score 90+, pachete de maxim 6 (12 doar exceptional); la 12/46/50 se opreste si se verifica. Mariela nu a raspuns la niciun mesaj; Lisseth are limita de 5 mesaje/saptamana atinsa (reset duminica).
