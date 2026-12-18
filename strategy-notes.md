@@ -508,3 +508,4 @@ Ordinea coloanelor din TikTok Affiliate Center → Sample requests:
 - Apare in Samples to review (1 request): Sample score 92, sample posting rate 48.84%, avg views/video 1.8K, 30-day GMV $173,759.86, 10.1K items sold, PPS 4.4/5.0, Beauty & Personal Care, 113.6K followers, Female 76%, 25-34.
 - Creator performant si cu rata mare de postare: prioritate pentru relatie (engagement, VIP Creator Team, produse noi). Bogdana o urmareste indeaproape; reminder programat pentru 19.12 dimineata.
 - DM scris (EN) sa o determine sa raspunda si sa interactioneze cu noi; fara contacte si fara promisiuni neconfirmate.
+- 18.12: Bogdana a aprobat manual sample-ul lui yoselinceniti (Samples to review). De urmarit: livrare, postare, raspuns la DM.
