@@ -482,3 +482,24 @@ Ordinea coloanelor din TikTok Affiliate Center → Sample requests:
 - Alina cere ca fiecare din echipa sa creeze un Google Account folosind emailul Titan (@mymedproducts.com), in ziua urmatoare, si sa confirme pe grup ca emailul si contul Google functioneaza.
 - Dupa confirmare: adaugare in Google Chat, apeluri saptamanale si task-uri de test in calendar.
 - Pasii: accounts.google.com -> Create account -> For my personal use -> „Use your existing email" -> cod de verificare primit pe emailul Titan.
+
+### Situatia celor 2 creatori cu pachete mari + plan giveaway (18.12)
+- Din Open Collab / manual approval, doi creatori au primit pachete uriase de Santa Hats (Vonadale), ambele Shipped, comenzi $0.00 care nu pot fi anulate (TikTok support confirma: livrarea continua):
+  - marielayroberto (@MARIELA PEREZ): 1.2M followers, Household appliances, pachet de 50, livrare estimata 24.12.
+  - lisseth.barrera7 (LISS FLORES): 9.7K followers, Womenswear, pachet de 46, comision 15%, livrare estimata 21.12.
+- Alina (18.12): „toti facem greseli, nu e un capat de tara; de aceea am spus, putina atentie". Bogdana vrea sa discute spre sfarsitul lui decembrie / inceputul lui ianuarie (primele 3 luni) si sa treaca full time din ianuarie. Bogdana nu mai pune intrebari suplimentare Alinei pe tema asta.
+- Realitate de timing: pachetele ajung tarziu pentru sezon (21 si 24.12). Dupa Craciun cererea pentru Santa Hats scade mult. Nu se pune GMV Max / ads pe aceste videouri; nu se cheltuie bani in plus.
+- Obiectiv: urmaritori noi pentru pagina TikTok Glow&Gear + continut, nu vanzari de caciuli.
+- Plan giveaway (un singur castigator):
+  - Continut: video cu toata familia in jurul bradului, toti cu caciuli, produs atasat.
+  - Premiu: un set de caciuli (6-8) din pachetul creatorului, trimis de creator; daca nu vrea sa trimita, premiul devine alt tip (fara transport). Cine plateste transportul nu e decis; nu se promite nimic.
+  - Intrare: follow la contul creatorului + follow la Glow&Gear + comentariu. Castigator ales random.
+  - Toti cei care urmaresc Glow&Gear primesc automat cuponul de urmaritori (min spend $29.99, activ pana 7.11.2027); promotii: buy more save more 5%/10% (pana 31.12), free shipping min $29.98 pe tot catalogul, Santa Hats 20% off pana 13.01.2027.
+  - Descriere video: „GIVEAWAY: win a family set of Santa hats! Follow me + @Glow&Gear + comment below. Winner picked Dec 23. Bonus: everyone who follows Glow&Gear gets a shop coupon on orders over $29.99. Not sponsored by TikTok." (Mariela: data 27.12.)
+  - Comentariu fixat cu linkul spre shop.
+  - Mesajele initiale (EN) se termina cu „what do you think?" ca sa primim raspuns. Transportul nu se mentioneaza in primul mesaj.
+- Calendar: 18.12 mesaje catre ambele; 21.12 Lisseth (livrare, reminder daca nu raspunde, link video); 24.12 Mariela (la fel); 26-29.12 raportare cifre si multumire. Un singur reminder per creator.
+- Plan dupa giveaway: propunem fiecareia un produs nesezonier (best-seller) ca test pentru ianuarie; doar daca videoul merge se discuta GMV Max (pe produs nesezonier).
+- Pagina „Sample approval rules" pentru Alina/Iryna (inainte de marti, Bogdana offline): doar pachete mici (4/6), criterii GMV/sample score/content fit, limita zilnica/saptamanala, urmarire post/vanzari per sample. Se potriveste cu cererea Irynei (sample-uri strategice, ROI). Inca de scris.
+- Baseline TikTok Glow&Gear (@glow_and_gear), 18.12: 3,641 followers, 12.7K likes, 306 following. De comparat pe 29.12. Videourile proprii au 29-404 vizualizari, deci reach-ul organic al paginii e mic; creatorii sunt cei care aduc audienta.
+- Seller Center, Promotions (18.12): Follower coupon with Min Spend $29.99 (Ongoing, pana 7.11.2027, GMV $1,678.62); Santa Hats 20% Off (Ongoing pana 13.01.2027, GMV $10,463.49); „10% - Entire Catalog - on Order Value $35+" (cupon nou, 17.12-14.01); Buy X get Y% off pana 31.12; Free shipping min $29.98 (indefinit).
