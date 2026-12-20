@@ -517,3 +517,10 @@ Ordinea coloanelor din TikTok Affiliate Center → Sample requests:
 - Cele 2 cazuri problema (aprobate 16.12): marielayroberto (pachet 50, L4, 30d GMV $81.7K din care $29.6K LIVE) si lisseth.barrera7 (pachet 46, L2, 30d GMV $26K din care $24.4K LIVE). Biografiile lor sunt in spaniola: mesajele catre ele merg mai bine in spaniola.
 - Creatori cu pachete mici care au postat: daniag2021 (12-pack, L6), jess_happydayz (6, LIVE GMV $129K), soylisimora (12-pack). Content Pending: ttsdealsforyou, thalia_hr, bessynoguera, karinablancoo, cuquilamoracome.
 - Regula noua propusa: aprobam doar creatori L4+ cu sample score 90+, pachete de maxim 6 (12 doar exceptional); la 12/46/50 se opreste si se verifica. Mariela nu a raspuns la niciun mesaj; Lisseth are limita de 5 mesaje/saptamana atinsa (reset duminica).
+
+## Update 19-20.12 (notite sesiune)
+- Follow-up creatori mari: poate duminica (dupa resetul limitei de mesaje, ~12 PM ora Seller Center), luni 21.12 si miercuri 23.12; marti offline. Luni dupa-amiaza call cu Alina + echipa.
+- Federica (TikTok Shop US rep): Bogdana trimite emailul oricum (reply in thread, informata/CC Alina), de preferat inainte de call-ul de luni.
+- Refund client (comanda "item not received"): "Refund without return" de $16.42 emis pe 18.12; mesaj catre client trimis; Alina informata.
+- Instagram @dermaplaning_glow ("Derma Glow"): organizare poze/video din folderul derma_glow se face intr-o sesiune LOCALA in Claude desktop (cloud nu poate atasa folderul). Linktree: astept linkul Amazon + TikTok Shop.
+- Raport Cruva per video (Content -> export videos): creat `reports/Glow&Gear Product Report - UPDATED 2026-12-20.xlsx` = sheet-ul vechi + 698 randuri noi (galbene; 149 postate dupa 07.12, 549 mai vechi care lipseau), tab "Ghid" cu locurile de inserare. Sheet-ul original ramane neatins; randurile vechi nu au fost reimprospatate.
