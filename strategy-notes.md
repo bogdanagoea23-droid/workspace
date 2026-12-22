@@ -524,3 +524,11 @@ Ordinea coloanelor din TikTok Affiliate Center → Sample requests:
 - Refund client (comanda "item not received"): "Refund without return" de $16.42 emis pe 18.12; mesaj catre client trimis; Alina informata.
 - Instagram @dermaplaning_glow ("Derma Glow"): organizare poze/video din folderul derma_glow se face intr-o sesiune LOCALA in Claude desktop (cloud nu poate atasa folderul). Linktree: astept linkul Amazon + TikTok Shop.
 - Raport Cruva per video (Content -> export videos): creat `reports/Glow&Gear Product Report - UPDATED 2026-12-20.xlsx` = sheet-ul vechi + 698 randuri noi (galbene; 149 postate dupa 07.12, 549 mai vechi care lipseau), tab "Ghid" cu locurile de inserare. Sheet-ul original ramane neatins; randurile vechi nu au fost reimprospatate.
+
+### Raspuns Federica (TikTok Shop US rep), Lark, 21.12 seara
+- Ideea cu caciulile in familie = buna ca sa valorificam sample-urile. Recomandare: ramane simplu, un video "family try-on" sau "festive unboxing" cu produsul linkat, nu LIVE complet + giveaway.
+- Timingul de Craciun e optional; continut de iarna ca varianta de rezerva daca sunt potrivite caciulile.
+- Cuponul de follower se promoveaza separat, cu conditiile exacte de eligibilitate si minimul de cheltuiala.
+- Evitam sa cerem follow la AMBELE conturi ca sa intre in giveaway. Orice giveaway se face doar cu functia oficiala TikTok Shop LIVE Giveaway, cu premiul si livrarea confirmate in prealabil.
+- Acum: continut util de la creatori + revizuit setarile de sample ale bundle-urilor mari, ca sa nu mai apara o aprobare supradimensionata.
+- ATENTIE: mesajele trimise pe 21.12 catre cele doua creatoare (pachetul de 50 / 46) cer follow la creatoare + la @glow_and_gear + comentariu. Contrazic sfatul. De corectat in urmatorul mesaj: varianta simpla (video try-on/unboxing cu produsul linkat), giveaway doar prin LIVE Giveaway oficial.
