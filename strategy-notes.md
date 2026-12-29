@@ -544,3 +544,4 @@ Ordinea coloanelor din TikTok Affiliate Center → Sample requests:
 ## IG @dermaplaning_glow suspendat (29.12)
 - 29.12, ~11:05 (ora Mac): contul IG apare ca suspendat ("accounts/suspended"); Bogdana a trimis apel pe 29.12, Instagram zice ca review-ul dureaza in jur de 1 ora. Daca profilul incalca Community Standards, e dezactivat definitiv si nu se mai poate face apel. Motivul nu e cunoscut.
 - Alina a intrebat pe Google Chat (Creators, Affiliates & Social Media): ce s-a intamplat pe partea de creatori in ultimele 10 zile si update pe contul de IG. De raspuns.
+- 29.12: email de la Instagram (primit 5:10, pe emailul contului): "Verify your account to continue using it" = confirma ca esti om. Profilul e invizibil pana la verificare; termen 180 de zile, apoi dezactivare definitiva. Verificarea se face direct din instagram.com/aplicatie, nu din linkul din email.
