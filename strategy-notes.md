@@ -532,3 +532,11 @@ Ordinea coloanelor din TikTok Affiliate Center → Sample requests:
 - Evitam sa cerem follow la AMBELE conturi ca sa intre in giveaway. Orice giveaway se face doar cu functia oficiala TikTok Shop LIVE Giveaway, cu premiul si livrarea confirmate in prealabil.
 - Acum: continut util de la creatori + revizuit setarile de sample ale bundle-urilor mari, ca sa nu mai apara o aprobare supradimensionata.
 - ATENTIE: mesajele trimise pe 21.12 catre cele doua creatoare (pachetul de 50 / 46) cer follow la creatoare + la @glow_and_gear + comentariu. Contrazic sfatul. De corectat in urmatorul mesaj: varianta simpla (video try-on/unboxing cu produsul linkat), giveaway doar prin LIVE Giveaway oficial.
+
+## Plan Open Collabs / Refundable / Exclusive price (29.12)
+- Cererea Irynei (WhatsApp): 3 idei de testat pe scara mica: (1) refundable samples pentru creatori noi, free doar pentru cei dovediti; (2) creator-exclusive pricing; (3) incentive pe performanta. Bogdana face research si prezinta planul.
+- Plan complet: `plans/open-collabs-plan-2026-12-29.md` (date din raportul Cruva + screenshoturi Seller Center + reguli TikTok).
+- Concluzii: Tools 20ct = 81% din GMV non-Santa; top 8 creatori = 64%; doar 14% dintre creatori ajung la 3 unitati (refundable cu prag >=3 e greu de atins); refundable deja setat pe aproape toate produsele; creator exclusive price nu e creat nicaieri si, conform TikTok, e doar pentru LIVE.
+- Craciunul trecut: Santa Hats si seturile de Craciun nu se mai imping deloc (propus: Free sample Not offered la Santa Hats).
+- Prioritate produse ianuarie: Tools 20ct > Razor Kit (stoc 0, restock) > At-Home Facial Tool Set (stoc 0) > 20-Count At-Home (stoc 36) > 2-in-1 Razor (stoc 727) > Oil/BladeWipe doar ca add-on. Wipes, scalpels, #10/#11, Zenooze, ARBON: nu.
+- Megan (megannnlynnx) a cerut restock la blades; Razor Kit stoc 0.
