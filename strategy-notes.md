@@ -540,3 +540,7 @@ Ordinea coloanelor din TikTok Affiliate Center → Sample requests:
 - Craciunul trecut: Santa Hats si seturile de Craciun nu se mai imping deloc (propus: Free sample Not offered la Santa Hats).
 - Prioritate produse ianuarie: Tools 20ct > Razor Kit (stoc 0, restock) > At-Home Facial Tool Set (stoc 0) > 20-Count At-Home (stoc 36) > 2-in-1 Razor (stoc 727) > Oil/BladeWipe doar ca add-on. Wipes, scalpels, #10/#11, Zenooze, ARBON: nu.
 - Megan (megannnlynnx) a cerut restock la blades; Razor Kit stoc 0.
+
+## IG @dermaplaning_glow suspendat (29.12)
+- 29.12, ~11:05 (ora Mac): contul IG apare ca suspendat ("accounts/suspended"); Bogdana a trimis apel pe 29.12, Instagram zice ca review-ul dureaza in jur de 1 ora. Daca profilul incalca Community Standards, e dezactivat definitiv si nu se mai poate face apel. Motivul nu e cunoscut.
+- Alina a intrebat pe Google Chat (Creators, Affiliates & Social Media): ce s-a intamplat pe partea de creatori in ultimele 10 zile si update pe contul de IG. De raspuns.
